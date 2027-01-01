@@ -1,0 +1,19 @@
+h1 {
+    font-size: 50px;
+    text-align: center;
+}
+.divisory {
+    background-color: aquamarine;
+    height: 30px
+}
+ul {
+    background-color: bisque;
+    padding: 10px;
+    text-align: center;
+}
+
+li {
+    display: inline-block;
+    font-size: large;
+    margin: 0 10px;
+}
